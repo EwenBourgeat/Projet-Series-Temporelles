@@ -1,0 +1,32 @@
+# Build Maven
+target/
+
+# Fichiers Java compilés
+*.class
+
+# IntelliJ IDEA
+*.iml
+.idea/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# macOS
+.DS_Store
+
+# Fichiers générés par l'application (CSV de demo)
+*.csv
+
+# Logs
+*.log
+
+# Fichiers locaux Claude
+.claude/
+
+# Sources Synthia (non necessaires, le jar est dans libs/)
+synthia-src/
+
+# Documents PDF
+*.pdf
